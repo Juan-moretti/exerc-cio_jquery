@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas Corporativa</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./main.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Lista de Tarefas</h1>
+
+        <form id="task-form" autocomplete="off">
+            <input 
+                id="task-input" 
+                type="text" 
+                placeholder="Digite uma tarefa..." 
+                aria-label="Campo para inserir nova tarefa"
+            >
+
+            <button type="submit" class="btn-add">Adicionar</button>
+            <button type="button" id="btn-cancel" class="btn-cancel">Cancelar</button>
+        </form>
+
+        <ul id="task-list"></ul>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="./main.js"></script>
+</body>
+</html>
+
+
